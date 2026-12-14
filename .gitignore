@@ -1,0 +1,5 @@
+.env
+.rnd
+cert/
+vendor/
+public/debug.json
